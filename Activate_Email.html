@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spaceman Academy — Activate Email Delivery</title>
+<style>
+  body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#F4F6FC;
+       display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;color:#1F2937;}
+  .card{background:#fff;max-width:460px;width:90%;padding:40px 36px;border-radius:18px;
+        box-shadow:0 10px 30px rgba(20,30,80,.08);text-align:center;}
+  h1{color:#1E2875;font-size:22px;margin:0 0 6px;}
+  .sub{color:#6B7280;font-size:14px;margin-bottom:24px;line-height:1.5;}
+  label{display:block;text-align:left;font-size:13px;font-weight:600;color:#4B5563;margin:0 0 6px;}
+  input{width:100%;padding:13px 15px;border:1.5px solid #E5E7EB;border-radius:10px;font-size:15px;
+        margin-bottom:16px;box-sizing:border-box;}
+  input:focus{outline:none;border-color:#3D4FE0;}
+  button{width:100%;background:#1E2875;color:#fff;border:none;padding:15px;border-radius:12px;
+         font-size:15px;font-weight:700;cursor:pointer;}
+  button:hover{background:#11154A;}
+  .note{margin-top:20px;font-size:12px;color:#9CA3AF;line-height:1.6;}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Activate Email Delivery</h1>
+    <div class="sub">Submit this once. FormSubmit will show a page and send a
+      confirmation email to <b>hello@spacemanacademy.com</b>. Open that email and
+      click the link — after that, your tests will email you automatically.</div>
+
+    <!-- Direct POST to FormSubmit. This is a real (visible) submission, so you
+         SEE FormSubmit's response and reliably get the activation email. -->
+    <form action="https://formsubmit.co/hello@spacemanacademy.com" method="POST">
+      <input type="hidden" name="_subject" value="Spaceman Academy — Email Delivery Activated">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+      <label>Your name (anything)</label>
+      <input type="text" name="Name" value="Activation Test" required>
+
+      <label>A test message</label>
+      <input type="text" name="Message" value="Confirming email delivery works" required>
+
+      <button type="submit">Submit &amp; Activate</button>
+    </form>
+
+    <div class="note">Tip: if you opened this as a file on your computer and it
+      doesn't work, upload it to your website and open it from the https:// link.</div>
+  </div>
+</body>
+</html>
